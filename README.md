@@ -1,4 +1,4 @@
-# Practica-5-Programacion-Dinamica
+# Práctica 5: Programación Dinámica
 
 **Materia:** Análisis y Diseño de Algoritmos  
 **Estudiante:** Iker Gael Cruz Vargas  
