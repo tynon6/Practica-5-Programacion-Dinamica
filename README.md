@@ -1,1 +1,1 @@
-# Practica-5-Programaci-n-Din-mica-
+# Practica-5-Programacion-Dinamica-
